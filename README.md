@@ -34,12 +34,12 @@
 
 ### 🚀 Current Journey
 
-*   🧠 **Currently learning:** Advanced DSA • AI/ML • Backend Development
+*   🧠 **Currently learning:** Advanced DSA • MERN stack
 *   🚀 **Building:** 
     *   **Loomis** — An AI-powered interview preparation and study platform.
     *   **JalTurn** — A dynamic irrigation turn scheduler prioritizing crop water access.
 *   🌱 **Exploring:** Open Source • GSoC • Software Engineering
-*   🎯 **Goal:** Become a strong Software Engineer
+
 
 ---
 
