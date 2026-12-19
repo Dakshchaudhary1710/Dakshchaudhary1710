@@ -4,7 +4,7 @@ I'm a software engineer building full-stack web applications and working on data
 
 ## Socials
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dakshchaudhary1710)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daksh-chaudhary-533396427)
 
 ## Tech Stack
@@ -27,7 +27,4 @@ I'm a software engineer building full-stack web applications and working on data
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## GitHub Stats
 
-![Daksh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dakshchaudhary1710&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dakshchaudhary1710&layout=compact&theme=tokyonight)
